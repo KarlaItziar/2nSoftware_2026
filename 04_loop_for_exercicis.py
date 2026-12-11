@@ -76,6 +76,7 @@ mitjana = sumatori/len(tensions)
 
 print(f"{mitjana}")
 
+
 # Exercici 7: Corrent en resistències
 # En un circuit s'aplica una tensió de 12 V a aquestes resistències:
 # resistencies = [100, 220, 470, 1000]
